@@ -2,26 +2,16 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 10:43:55 PM 29-11-2026 (BD Time)
-# Live Match : 5
+# Last Updated: 04:59:23 AM 30-11-2026 (BD Time)
+# Live Match : 0
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" group-title="Fancode",Desert Vipers Vs Gulf Giants
-https://fancode.sm-monirul-islam-rs.workers.dev/4251060/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Muscat Shaheens  Women Vs Danube Titans  Women
-https://fancode.sm-monirul-islam-rs.workers.dev/4250915/index.m3u8
-#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540543/4251119_CASACARDS_SPORTY_APP.png" group-title="Fancode",Rcd Mallorca Vs Castellón
-https://fancode.sm-monirul-islam-rs.workers.dev/4251119/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg" group-title="Fancode",Day 4
-https://fancode.sm-monirul-islam-rs.workers.dev/4250889/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" group-title="Fancode",Fim Awards Ceremony
-https://fancode.sm-monirul-islam-rs.workers.dev/4251311/index.m3u8
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:30 AM 30-11-2026
+# last_update: 05:20:32 AM 30-11-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Fancode",2nd Test - Day 4 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796040766~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8d3a3a2ae8fc3eb44d68e44fb5138c4a97bf9c55b8ef3285af655f19d2d4d779
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796044432~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=887f94222f3402eec8ba9b8894050e367724451599dae2d73abbafc8958cb1ed
