@@ -2,22 +2,16 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 12:40:45 AM 29-11-2026 (BD Time)
-# Live Match : 3
+# Last Updated: 06:13:21 AM 29-11-2026 (BD Time)
+# Live Match : 0
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251058_53162_GG_DC_FC-APP.jpg" group-title="Fancode",Gulf Giants Vs Dubai Capitals
-https://fancode.sm-monirul-islam-rs.workers.dev/4251058/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250973_53025_AAS_ALTW_FC-App_1795077051519.png" group-title="Fancode",Al Ahli Saudi Fc Vs Al Taawoun Fc
-https://fancode.sm-monirul-islam-rs.workers.dev/4250973/index.m3u8
-#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540540/4251118_CASACARDS_SPORTY_APP.png" group-title="Fancode",Eibar Vs Burgos Cf
-https://fancode.sm-monirul-islam-rs.workers.dev/4251118/index.m3u8
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 05:50:32 AM 29-11-2026
+# last_update: 06:20:29 AM 29-11-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Fancode",2nd Test - Day 3 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795959832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d8a833bd145f705b345afb0ec22bdd89370f73a7001fbbed43286150c760ae75
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795961604~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=09a7c31cddbbcc29ad222025900ebe5393d0728c3f6da8c4aaeaa78d99e17b59
