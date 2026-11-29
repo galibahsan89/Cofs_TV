@@ -2,20 +2,24 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 01:49:51 PM 29-11-2026 (BD Time)
-# Live Match : 2
+# Last Updated: 10:43:55 PM 29-11-2026 (BD Time)
+# Live Match : 5
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250426_53125_AS-W_HB-W_fc-web_1793352701264.jpg" group-title="Fancode",Adelaide Strikers Women Vs Hobart Hurricanes Women
-https://fancode.sm-monirul-islam-rs.workers.dev/4250426/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Test_Twenty_2026FC-WEB.jpg" group-title="Fancode",South Asia Vs Sub Saharan Africa
-https://fancode.sm-monirul-islam-rs.workers.dev/4250958/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" group-title="Fancode",Desert Vipers Vs Gulf Giants
+https://fancode.sm-monirul-islam-rs.workers.dev/4251060/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Muscat Shaheens  Women Vs Danube Titans  Women
+https://fancode.sm-monirul-islam-rs.workers.dev/4250915/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540543/4251119_CASACARDS_SPORTY_APP.png" group-title="Fancode",Rcd Mallorca Vs Castellón
+https://fancode.sm-monirul-islam-rs.workers.dev/4251119/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg" group-title="Fancode",Day 4
+https://fancode.sm-monirul-islam-rs.workers.dev/4250889/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" group-title="Fancode",Fim Awards Ceremony
+https://fancode.sm-monirul-islam-rs.workers.dev/4251311/index.m3u8
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:20:28 PM 29-11-2026
+# last_update: 10:50:30 PM 29-11-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029521/1795039582000388_ISL26_EBFC_vs_Mohun_Bagan_Super_Giant_landscape_thumb.jpg" group-title="Fancode",East Bengal FC vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive2911/ENG/master.m3u8?hdnea=exp=1796019228~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=192b8274bb1712d4de30b288c4f8931bf205258e743c82f356ef17a065fa54dd
