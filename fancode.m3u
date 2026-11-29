@@ -15,7 +15,9 @@ https://fancode.sm-monirul-islam-rs.workers.dev/4250958/index.m3u8
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 03:50:25 PM 29-11-2026
+# last_update: 04:50:33 PM 29-11-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="Fancode",FC Goa vs Kerala Blasters FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1795999433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=30b1939cb910576d30527544c2fa1df0e894f064218bfd4d42d2731935984d76
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg" group-title="Fancode",Mubadala Abu Dhabi Sail GP - Day 2 - Sail GP 2026
-https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48
+https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795999433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=30b1939cb910576d30527544c2fa1df0e894f064218bfd4d42d2731935984d76
