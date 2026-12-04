@@ -2,20 +2,30 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:38:26 AM 03-12-2026 (BD Time)
-# Live Match : 3
+# Last Updated: 10:58:21 AM 04-12-2026 (BD Time)
+# Live Match : 4
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Fancode",New South Wales Vs Western Australia
-https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Fancode",Victoria Vs Queensland
-https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Fancode",South Australia Vs Tasmania
 https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251174_53172_NEP_ITA_FC-App.png" group-title="Fancode",Nepal Vs Italy
+https://fancode.sm-monirul-islam-rs.workers.dev/4251174/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251175_53172_NAM_UGA_FC-App.png" group-title="Fancode",Namibia Vs Uganda
+https://fancode.sm-monirul-islam-rs.workers.dev/4251175/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-app.jpg" group-title="Fancode",Bhutan Vs Nepal A
+https://fancode.sm-monirul-islam-rs.workers.dev/4251317/index.m3u8
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:41 AM 04-12-2026
+# last_update: 07:20:27 PM 04-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Fancode",Nedbank Golf Challenge - Day 2 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="Fancode",Odisha FC vs Bengaluru FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg" group-title="Fancode",Prelims & Main Card - Zuffa Boxing
+https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Fancode",East Bengal FC vs Punjab FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796440381~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f2154f61f03787b42bec058b895f88fe30ef5445e7e1207c9379333dc9da0ee8
