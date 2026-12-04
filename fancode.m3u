@@ -2,14 +2,20 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:58:43 AM 02-12-2026 (BD Time)
-# Live Match : 0
+# Last Updated: 09:38:26 AM 03-12-2026 (BD Time)
+# Live Match : 3
 #=================================
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Fancode",New South Wales Vs Western Australia
+https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Fancode",Victoria Vs Queensland
+https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Fancode",South Australia Vs Tasmania
+https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 12:50:32 AM 02-12-2026
+# last_update: 06:50:41 AM 04-12-2026
 
