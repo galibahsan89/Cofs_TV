@@ -1,20 +1,28 @@
 name: Build IPTV playlist 4
 
 on:
+  schedule:
+    - cron: "0 */6 * * *"     # every 6 hours (token lasts ~12h)
   push:
     paths:
-      - "list_4.json"
       - "build_playlist_4.py"
+      - "list_4.json"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+env:
+  LIST_URL: "PASTE_THE_LIST_URL_HERE"
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Test connectivity
+        run: curl -sS -m 20 -o /dev/null -w "HTTP %{http_code}\n" -A "Mozilla/5.0" "$LIST_URL" || echo "Site not reachable from GitHub - will fall back to list_4.json"
 
       - name: Build playlist
         run: python3 build_playlist_4.py
