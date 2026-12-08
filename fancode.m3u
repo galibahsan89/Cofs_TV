@@ -1,25 +1,20 @@
 #EXTM3U
 #=================================
+# Playlist name : Fancode BD Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:21:52 AM 05-12-2026 (BD Time)
-# Live Match : 5
+# Last Updated: 08:33:20 PM 08-12-2026 (BD Time)
+# All channel : 1
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" group-title="Fancode",Jersey Vs United Arab Emirates
-https://fancode.sm-monirul-islam-rs.workers.dev/4251176/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" group-title="Fancode",Canada Vs Kuwait
-https://fancode.sm-monirul-islam-rs.workers.dev/4251177/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Fancode",New South Wales Vs Western Australia
-https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Fancode",Victoria Vs Queensland
-https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Fancode",South Australia Vs Tasmania
-https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
+#EXTINF:-1 tvg-id="4251071" tvg-name="Dubai Capitals Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode",ENG | Dubai Capitals Vs Sharjah Warriorz
+https://bd-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:20:38 AM 08-12-2026
+# last_update: 09:50:29 PM 08-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Fancode",Bayern Munich vs SK Slavia Praha - UEFA Youth League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796794934~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=579fb13e1bf8223c3067e4ba05e79410e797a903f89b762c9450fec9a486711c
