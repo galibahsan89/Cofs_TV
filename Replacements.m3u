@@ -59,7 +59,7 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
 https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel24.bd" group-title="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Channel_24_Logo.svg",Channel 24 HD
-https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8
+http://172.19.178.141:18190/channel_24/tracks-v1/index.fmp4.m3u8?token=1410b88dfbb29291c4aa910c1f84244ee408c7de-b2431bd4950dace1518c1ac4dc54555d-1798658054-1798646954
 
 #EXTINF:-1 tvg-id="EkattorTV.bd" group-title="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Ekattor_TV_Logo.svg",Ekattor HD
 https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
