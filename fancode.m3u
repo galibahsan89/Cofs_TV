@@ -3,7 +3,7 @@
 # Playlist name : Fancode BD Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 03:31:13 AM 30-12-2026 (BD Time)
+# Last Updated: 08:00:50 AM 30-12-2026 (BD Time)
 # All channel : 1
 #=================================
 #EXTINF:-1 tvg-id="4250034" tvg-name="Southampton F.c. Vs West Ham United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg" tvg-language="English" group-title="Fancode",ENG | Southampton F.c. Vs West Ham United
@@ -14,5 +14,7 @@ https://bd-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 03:50:37 AM 30-12-2026
+# last_update: 08:20:45 AM 30-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Fancode",Northern Brave vs Central Hinds - Women's Super Smash 2026/27
+https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive2912/ENG/master.m3u8?hdnea=exp=1798647153~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a7ed5d88bab1a5ba7f4f6e988dc2d29244aca9a70de6970c8ed22c5021e1c6da
