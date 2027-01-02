@@ -3,18 +3,16 @@
 # Playlist name : Fancode BD Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 01:00:45 AM 02-01-2027 (BD Time)
-# All channel : 2
+# Last Updated: 06:30:43 AM 02-01-2027 (BD Time)
+# All channel : 0
 #=================================
-#EXTINF:-1 tvg-id="4251009" tvg-name="Al Nassr Fc Vs Al Hilal Sfc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251009_53025_ANF_AHS_FC-App_1795077050693.png" tvg-language="English" group-title="Fancode",ENG | Al Nassr Fc Vs Al Hilal Sfc
-https://bd-mc-vod.fancode.com/mumbai/4251009_english_hls_53d7f1a03421179_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4250037" tvg-name="Burnley Vs Sheffield United F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250037_52993_BUR_SHF_fc-web.jpg" tvg-language="English" group-title="Fancode",ENG | Burnley Vs Sheffield United F.c.
-https://bd-mc-vod.fancode.com/mumbai/4250037_english_hls_25870b387313744_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 404: Not Found
 #EXTM3U
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 12:50:33 AM 02-01-2027
+# last_update: 06:20:30 AM 02-01-2027
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Fancode",Day 2 - United Cup 2027
+https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798899163~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d6d88ce908ddda65e88e801c14904aaf0e881ddbbf3508c48184381106f3bde2
